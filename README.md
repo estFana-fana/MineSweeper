@@ -66,6 +66,7 @@ the top.
 | `f <row> <col>` | Place or remove a flag, e.g. `f 2 7`           |
 | `h`             | Peek at the hidden grid (for testing)          |
 | `q`             | Give up this round                             |
+| `Ctrl + d`      | Quit the game entirely                         |
 
 ## Rules
 
