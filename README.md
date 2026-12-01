@@ -1,1 +1,1 @@
-# IDK-Sweeper
+# MinSweeper
