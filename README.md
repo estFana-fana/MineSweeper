@@ -15,17 +15,18 @@ javac -d out src/*.java
 java -cp out Minesweeper
 ```
 
-**IntelliJ IDEA:** pick **Play Minesweeper** in the run-configuration
-dropdown at the top right and press the green ▶ Run button. It opens the game
-in IntelliJ's built-in **Terminal** tab, where the screen really clears after
-every move.
+**IntelliJ IDEA:** open IntelliJ's built-in Terminal (**⌥F12** on Mac,
+**Alt+F12** on Windows, or **View → Tool Windows → Terminal**) and type the
+terminal commands above. The screen really clears after every move there.
 
 Don't use the ▶ next to `main` in `Minesweeper.java`. That runs the game in
 IntelliJ's Run window, which can't clear the screen, so every old move stays
-on screen. You can also open the Terminal yourself (**⌥F12**, or
-**View → Tool Windows → Terminal**) and type the terminal commands above.
+on screen.
 
-Any recent version of Java works. The IntelliJ project is set up for JDK 25.
+If IntelliJ doesn't recognise the code after you open the project,
+right-click the `src` folder and choose **Mark Directory as → Sources Root**.
+
+Any recent version of Java works (Java 18 or newer).
 
 The screen is redrawn after every command, so the board, the last message and
 the list of commands always stay in the same place. You never need to scroll.
@@ -66,7 +67,7 @@ the top.
 | `f <row> <col>` | Place or remove a flag, e.g. `f 2 7`           |
 | `h`             | Peek at the hidden grid (for testing)          |
 | `q`             | Give up this round                             |
-| `Ctrl + d`      | Quit the game entirely                         |
+| `Ctrl + D`      | Quit the game entirely (Windows: `Ctrl + Z`, then Enter) |
 
 ## Rules
 
