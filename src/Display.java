@@ -47,7 +47,6 @@ public class Display {
         System.out.println("           f <row> <col>  place / remove a flag " + FLAG_EMOJI + ", e.g. f 4 5");
         System.out.println("           h              peek at the hidden grid");
         System.out.println("           q              give up");
-        System.out.println("           Ctrl + d       quit the game entirely");
     }
 
     // ------------------------------------------------------------------
